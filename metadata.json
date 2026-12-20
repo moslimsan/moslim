@@ -1,0 +1,6 @@
+{
+  "name": "12-Day Rescue",
+  "description": "University exam rescue planner helping students organize 7 subjects across 12 days toward a 10/20 pass target and 12/20 ambitious goal, with Arabic RTL default and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
